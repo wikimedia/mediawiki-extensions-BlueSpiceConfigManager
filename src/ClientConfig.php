@@ -48,4 +48,16 @@ class ClientConfig {
 		];
 	}
 
+	/**
+	 * @return array
+	 */
+	public static function getMainPathExcludeList() {
+		$services = MediaWikiServices::getInstance();
+		$bsgConfig = $services->getConfigFactory()->makeConfig( 'bsg' );
+
+		return [
+			'exclude' => $bsgConfig->get( 'ConfigManagerMainPathExcludeList' )
+		];
+	}
+
 }

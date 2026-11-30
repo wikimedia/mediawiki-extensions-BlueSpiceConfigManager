@@ -87,6 +87,10 @@
 					"name": "offset.json",
 					"callback": "\\BlueSpice\\ConfigManager\\ClientConfig::getToolbarOffset"
 				},
+				{
+					"name": "mainPathExcludeList.json",
+					"callback": "\\BlueSpice\\ConfigManager\\ClientConfig::getMainPathExcludeList"
+				},
 				"ui/panel/ConfigManager.js",
 				"ui/pages/ConfigPage.js",
 				"ui/toolbar/ConfigToolbar.js",
@@ -142,6 +146,9 @@
 		},
 		"ConfigManagerToolbarOffset": {
 			"value": 64
+		},
+		"ConfigManagerMainPathExcludeList": {
+			"value": []
 		}
 	},
 	"manifest_version": 2,

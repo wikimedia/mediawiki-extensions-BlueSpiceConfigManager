@@ -15,7 +15,8 @@ bs.configmanager.ui.toolbar.ConfigToolbar = function ( config ) {
 			header: mw.message( 'bs-configmanager-mainpath' ).plain(),
 			title: mw.message( 'bs-configmanager-mainpath' ).plain(),
 			promote: [ 'feature' ],
-			include: [ 'feature', 'extension', 'package' ]
+			include: [ 'feature', 'extension', 'package' ],
+			exclude: require( '../../mainPathExcludeList.json' ).exclude
 		},
 		{
 			name: 'save',
