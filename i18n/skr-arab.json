@@ -1,10 +1,29 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"action-bluespiceconfigmanager-viewspecialpage": "خاص صفحہ \"{{int:bluespiceconfigmanager}}\" ݙیکھو",
+	"bluespiceconfigmanager": "کنفگ مینیجر",
+	"bs-configmanager-text": "کنفگریشن",
+	"bs-configmanager-desc": "منتظماں کوں ہک خاص صفحے توں پوری وکی دی کنفگریشن کرݨ دا موقع ݙیندی ہے",
+	"bs-configmanager-noentry": "کُئی اندراج کائنی ملیا",
+	"bs-configmanager-mainpath": "ݙیکھݨ آلا موڈ",
 	"bs-configmanager-search": "ڳولو",
+	"apihelp-bs-configmanager-tasks-summary": "کماں دا انتظام کرو",
+	"apihelp-bs-configmanager-store-summary": "سٹوراں دا انتظام کرو",
+	"right-bluespiceconfigmanager-viewspecialpage": "خاص صفحے [[Special:BlueSpiceConfigManager]] تئیں رسائی",
+	"log-name-bs-config-manager": "ترتیب منتظم لاگ",
+	"log-description-bs-config-manager": "ترتیب منتظم وچ تبدیلیاں لاگ کرو۔",
+	"log-show-hide-bs-config-manager": "$1 ترتیب منتظم لاگ",
+	"logeventslist-bs-config-manager-log": "ترتیب منتظم لاگ",
+	"logentry-bs-config-manager-modify": "$1 ترتیب $4 کوں $5 توں $6 وچ بدلیا",
+	"bs-configmanager-discard-open-changes": "محفوظ کائنی تھئیاں تبدیلیاں ہِن۔ کھلیاں تبدیلیاں چھوڑ ݙیو؟",
+	"bs-configmanager-notify-configuration-saved": "کنفگریشن محفوظ تھی ڳئی",
 	"bs-configmanager-toolbar-action-save-label": "سانبھو",
-	"bs-configmanager-toolbar-action-discard-label": "مُکاؤ"
+	"bs-configmanager-toolbar-action-discard-label": "مُکاؤ",
+	"bs-configmanager-notify-configuration-save-failed": "کنفگریشن محفوظ کائنی تھی سڳی",
+	"bs-configmanager-generic-invalid-field": "غلط قدر"
 }
